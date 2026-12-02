@@ -1,0 +1,15 @@
+<resources>
+    <color name="bg">#0B0B10</color>
+    <color name="card">#15151C</color>
+    <color name="card_stroke">#23232D</color>
+    <color name="card_hi">#1C1C25</color>
+    <color name="text">#F5F5F7</color>
+    <color name="text2">#9B9BA7</color>
+    <color name="accent">#7C5CFF</color>
+    <color name="accent2">#4DA3FF</color>
+    <color name="green">#34C759</color>
+    <color name="amber">#FFB020</color>
+    <color name="red">#FF453A</color>
+    <color name="track_off">#2C2C37</color>
+    <color name="thumb_off">#8C8C98</color>
+</resources>

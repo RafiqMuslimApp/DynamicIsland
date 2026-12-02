@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">الجزيرة الديناميكية</string>
+    <string name="acc_desc">تسمح للجزيرة بالظهور فوق شريط الحالة وإخفائه. لا تقرأ أي محتوى من الشاشة ولا تجمع أي بيانات.</string>
+</resources>
